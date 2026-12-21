@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.3.1](https://github.com/Jmainguy/helm-webapp/compare/helm-webapp-v4.3.0...helm-webapp-v4.3.1) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** refresh dependencies and release workflows ([ee1789f](https://github.com/Jmainguy/helm-webapp/commit/ee1789f56979dc5b210c00b1b5c1c4e54ab7a6b5))
+
 ## [4.3.0](https://github.com/Jmainguy/helm-webapp/compare/helm-webapp-v4.2.4...helm-webapp-v4.3.0) (2026-09-08)
 
 
